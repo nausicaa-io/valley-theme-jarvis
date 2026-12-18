@@ -71,7 +71,7 @@
   --markdown-bg: var(--pane-bg);
   --markdown-text: var(--text-color);
   --markdown-font: var(--body-font);
-  --markdown-size: var(--text-font-size);
+  --markdown-size: calc(var(--text-font-size) * .875);
   --markdown-line-height: 1.7;
   --markdown-paragraph-spacing: 1.05em;
   --markdown-heading-font: 'Avenir Next', 'Segoe UI', sans-serif;
