@@ -394,7 +394,7 @@
 
 :where([data-design-theme='jarvis']) .tab { font-family: var(--jv-hud); font-weight: 600; font-size: .98em; letter-spacing: .03em; }
 
-:where([data-design-theme='jarvis']) .tab-bar .tab.active { box-shadow: inset 1px 0 0 var(--jv-rule), inset -1px 0 0 var(--jv-rule); background-color: var(--tab-active-bg); background-image: linear-gradient(var(--jv-bracket), var(--jv-bracket)), linear-gradient(var(--jv-bracket), var(--jv-bracket)), linear-gradient(var(--jv-bracket), var(--jv-bracket)), linear-gradient(var(--jv-bracket), var(--jv-bracket)), linear-gradient(var(--jv-rule), var(--jv-rule)); background-size: var(--jv-bracket-size) 1px, 1px var(--jv-bracket-size), var(--jv-bracket-size) 1px, 1px var(--jv-bracket-size), 100% 1px; background-position: 0 0, 0 0, 100% 0, 100% 0, 0 0; background-repeat: no-repeat; }
+:where([data-design-theme='jarvis']) .tab-bar:not(.tab-bar-icon-only) .tab.active { box-shadow: inset 1px 0 0 var(--jv-rule), inset -1px 0 0 var(--jv-rule); background-color: var(--tab-active-bg); background-image: linear-gradient(var(--jv-bracket), var(--jv-bracket)), linear-gradient(var(--jv-bracket), var(--jv-bracket)), linear-gradient(var(--jv-bracket), var(--jv-bracket)), linear-gradient(var(--jv-bracket), var(--jv-bracket)), linear-gradient(var(--jv-rule), var(--jv-rule)); background-size: var(--jv-bracket-size) 1px, 1px var(--jv-bracket-size), var(--jv-bracket-size) 1px, 1px var(--jv-bracket-size), 100% 1px; background-position: 0 0, 0 0, 100% 0, 100% 0, 0 0; background-repeat: no-repeat; }
 
 :where([data-design-theme='jarvis']) .tab-bar.tab-bar-icon-only { border-bottom-color: var(--jv-rule); }
 
