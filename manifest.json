@@ -1,8 +1,8 @@
 {
   "id": "jarvis",
   "name": "Jarvis",
-  "version": "2.0.0",
-  "description": "A cyan command center: luminous grids, angular controls, instrument-panel tabs, and translucent icy or midnight surfaces.",
+  "version": "3.0.0",
+  "description": "A heads-up display for your notes: cyan line work on blue-black glass, wide display titles, gold section headings, corner-bracket frames, a full reticle icon set and a spinning reactor-core startup, with a cool blueprint Light mode.",
   "author": [
     "nausicaa"
   ],
