@@ -13,3 +13,4 @@ Jarvis is a Valley theme in the style of a heads-up display: cyan line work on b
 - Every Light and Dark text pair stays at least 4.5:1 and every control border at least 3:1 (`Work/lanes/jarvis-theme/contrast.py`); recheck both modes after any colour change.
 - Public files name no film, studio, character, other application, theme or author: describe the look, never its origin.
 - Nothing copyrighted enters the repository: CSS, icons and artwork are drawn from scratch; gallery screenshots show only synthetic content.
+- Workspace tab styling (`.tab-bar .tab.active`) excludes the right sidebar's icon bar with `.tab-bar:not(.tab-bar-icon-only)`: the icon bar keeps its own active fill and light icon from the `--inspector-tab-active-*` tokens, or the active icon ends up light on the pane colour (18 Dec).
