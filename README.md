@@ -23,7 +23,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/note.png">
-  <img src="gallery/light/note.png" alt="A drone test log in reading view with a checklist, a results table, a tip box and a code sample, beside the open file list.">
+  <img src="gallery/light/note.png" alt="A film-club rewatch log in reading view with a checklist, a watch-order table, a tip box and a code sample, beside the open file list.">
 </picture>
 
 ## Readouts you can read
@@ -32,7 +32,7 @@ The note title and H1 are set in a wide display face, H2 in gold, uppercase and 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/editing.png">
-  <img src="gallery/light/editing.png" alt="The same drone test log being edited, showing the checklist, the results table and the code block.">
+  <img src="gallery/light/editing.png" alt="The same rewatch log being edited, showing the checklist, the watch-order table and the code block.">
 </picture>
 
 While you write, the caret, list markers and checkboxes are cyan, code is set in a monospaced readout face with its own syntax colours, and the active tab carries corner brackets.
@@ -41,7 +41,7 @@ While you write, the caret, list markers and checkboxes are cyan, code is set in
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/calendar.png">
-  <img src="gallery/light/calendar.png" alt="A week calendar with timed events, an all-day row and a line marking the current time.">
+  <img src="gallery/light/calendar.png" alt="A movie-marathon week with timed events, an all-day row and a line marking the current time.">
 </picture>
 
 Plugin pages take the blue-black chrome, the condensed labels and the cyan accent. Every corner in the app is square, and menus, popovers, modals and tooltips are framed in brackets.

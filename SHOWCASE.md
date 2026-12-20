@@ -4,19 +4,19 @@
 
 Work inside a calm heads-up display: cyan line work on blue-black glass, wide display titles, gold section headings and corner-bracket frames, with a cool blueprint Light mode.
 
-![A drone test log in reading view with a checklist, a results table, a tip box and a code sample, beside the open file list.](gallery/dark/note.png)
+![A film-club rewatch log in reading view with a checklist, a watch-order table, a tip box and a code sample, beside the open file list.](gallery/dark/note.png)
 
 ## Readouts you can read
 
 The note title and H1 are set in a wide display face, H2 in gold, uppercase and tracked, and the other headings in a condensed label face. Text stays plain and unlit while cyan draws the line work, and callouts, code blocks and quotes sit in thin corner brackets with uppercase titles and table headers.
 
-![The same drone test log being edited, showing the checklist, the results table and the code block.](gallery/dark/editing.png)
+![The same rewatch log being edited, showing the checklist, the watch-order table and the code block.](gallery/dark/editing.png)
 
 While you write, the caret, list markers and checkboxes are cyan, code is set in a monospaced readout face with its own syntax colours, and the active tab carries corner brackets.
 
 ## Plugins in the same look
 
-![A week calendar with timed events, an all-day row and a line marking the current time.](gallery/dark/calendar.png)
+![A movie-marathon week with timed events, an all-day row and a line marking the current time.](gallery/dark/calendar.png)
 
 Plugin pages take the blue-black chrome, the condensed labels and the cyan accent. Every corner in the app is square, and menus, popovers, modals and tooltips are framed in brackets.
 
