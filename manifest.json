@@ -1,7 +1,7 @@
 {
   "id": "jarvis",
   "name": "Jarvis",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "A heads-up display for your notes: cyan line work on blue-black glass, wide display titles, gold section headings, corner-bracket frames, a full reticle icon set and a spinning reactor-core startup, with a cool blueprint Light mode.",
   "author": [
     "nausicaa"
