@@ -1,5 +1,7 @@
 # Jarvis
 
+## A heads-up display for your notes
+
 Work inside a calm heads-up display: cyan line work on blue-black glass, wide display titles, gold section headings and corner-bracket frames, with a cool blueprint Light mode.
 
 ![A drone test log in reading view with a checklist, a results table, a tip box and a code sample, beside the open file list.](gallery/dark/note.png)
@@ -20,7 +22,7 @@ Plugin pages take the blue-black chrome, the condensed labels and the cyan accen
 
 ## Blueprint by day
 
-![The Themes page in Settings with this theme selected and its own icons in the side navigation.](gallery/dark/settings.png)
+![The same note in Dark and Light, split diagonally: Dark on the left, Light on the right.](gallery/dark/modes.png)
 
 Jarvis follows Valley's Light and Dark appearance, which you switch in the status bar: Dark is cyan on blue-black, Light a cool blueprint paper with deep teal lines and dark gold H2 headings. Choose it under **Settings → Themes** with **Apply theme**; the Settings navigation then shows the theme's own icons.
 

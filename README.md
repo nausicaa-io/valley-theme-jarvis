@@ -49,8 +49,8 @@ Plugin pages take the blue-black chrome, the condensed labels and the cyan accen
 ## Blueprint by day
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/settings.png">
-  <img src="gallery/light/settings.png" alt="The Themes page in Settings with this theme selected and its own icons in the side navigation.">
+  <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/modes.png">
+  <img src="gallery/light/modes.png" alt="The same note in Dark and Light, split diagonally: Dark on the left, Light on the right.">
 </picture>
 
 Jarvis follows Valley's Light and Dark appearance, which you switch in the status bar: Dark is cyan on blue-black, Light a cool blueprint paper with deep teal lines and dark gold H2 headings. Choose it under **Settings → Themes** with **Apply theme**; the Settings navigation then shows the theme's own icons.
